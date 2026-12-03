@@ -1,6 +1,0 @@
-{
-    "version":  "0.10.0",
-    "download":  "spiderbim-0.10.0-rh8_37-win.yak",
-    "sha256":  "a75cfd8ae43025c27fe8b5e97c8e117bc7765d67870b3672efc64aad366c9461",
-    "notes":  "IFC4 export (BimExportIfc); one Spider BIM toolbar tab with the logo; package icon. Restart Rhino once (loader changed)."
-}
